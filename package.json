@@ -1,0 +1,22 @@
+{
+  "name": "playwrightapitesting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "luxon": "^3.7.2"
+  }
+  
+}
